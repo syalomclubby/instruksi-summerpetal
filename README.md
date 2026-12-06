@@ -226,9 +226,9 @@ Akun tersebut disimpan sebagai data Admin di database. Belum ada halaman login v
 
 Semua kode inti sudah disediakan. Pembagian berikut hanya agar tiga anggota memahami bagian masing-masing:
 
-- **Anggota 1 — Data master:** `model/Admin.java`, `model/Pelanggan.java`, `model/Produk.java`, `model/Kategori.java`, serta DAO terkait.
-- **Anggota 2 — Pesanan:** `model/Pesanan.java`, `model/DetailPesanan.java`, enum pesanan, `dao/PesananDAO.java`, dan bagian pesanan pada `service/AdminService.java`.
-- **Anggota 3 — Pembayaran dan koneksi:** `model/Pembayaran.java`, enum pembayaran, `dao/PembayaranDAO.java`, `service/PembayaranService.java`, `database/DatabaseConnection.java`, `Main.java`.
+- **Winsen 1 — Data master:** `model/Admin.java`, `model/Pelanggan.java`, `model/Produk.java`, `model/Kategori.java`, serta DAO terkait.
+- **Syalom 2 — Pesanan:** `model/Pesanan.java`, `model/DetailPesanan.java`, enum pesanan, `dao/PesananDAO.java`, dan bagian pesanan pada `service/AdminService.java`.
+- **Fandel 3 — Pembayaran dan koneksi:** `model/Pembayaran.java`, enum pembayaran, `dao/PembayaranDAO.java`, `service/PembayaranService.java`, `database/DatabaseConnection.java`, `Main.java`.
 
 Ketiganya perlu memahami alur umum:
 
